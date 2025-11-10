@@ -1,0 +1,1 @@
+By developing a cloud calculator program using Java socket API, the client sends arithmetic operations (ADD, SUB, MUL, DIV) to the server as text, and the server calculates them and returns a structured response to the client.
