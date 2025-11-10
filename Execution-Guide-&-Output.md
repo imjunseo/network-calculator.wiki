@@ -17,4 +17,4 @@ Since the config file is not found, subtraction is performed with the default se
 
 If the config file is not found, the multiplication is performed with the default settings and the answer is printed.
 
-Ecution order: creating a server_info.dat file, running calculator_server.java first, and then running calculator_client.java.
+Execution order: creating a server_info.dat file, running calculator_server.java first, and then running calculator_client.java.
