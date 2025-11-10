@@ -1,0 +1,3 @@
+Referring to the HTTP Status/Header format, we define the following ASCII-based protocol:
+Client request: A single line in the format [command] [argument1] [argument2], separated by spaces. For example, ADD 10 20, DIV 25 0.
+Server response: Consists of two lines, the first line is the status, and the second line is the value or error message. For example, 200 OK, 400 ERROR (divide by zero), 401 ERROR (error in number of arguments), 500 ERROR (other operation error).
